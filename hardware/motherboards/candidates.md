@@ -1,5 +1,5 @@
 # Intel core candidates / Candidatos de núcleo Intel
-Research snapshot: 2026-12-01. Manufacturer specifications only; no purchase, stock, sample price, shipping or physical tests verified.
+Research snapshot: 2026-12-01. Manufacturer specifications only; no purchase, confirmed stock, binding quote, shipping or physical tests verified. Published prices are recorded in the [catalog](../../docs/data/catalog.json).
 
 | Candidate | Socket | RAM | GPU connection | Role |
 |---|---|---|---|---|
@@ -13,4 +13,4 @@ Research snapshot: 2026-12-01. Manufacturer specifications only; no purchase, st
 - Lenovo PSREF: https://psref.lenovo.com/Product/ThinkPad/ThinkPad_P1_Gen_7?tab=spec — upgradable LPCAMM2. Replacement guide: https://www.ifixit.com/Guide/Lenovo+ThinkPad+P1+Gen+7+LPCAMM2+Memory+Replacement/172267
 
 ## Selection gates
-No final selection until unit procurement, actual price, mechanical drawing, cooler mounting/height, RAM clearance, CPU/VRM power limits, GPU link and power, panel pinout, Linux, and physical validation are confirmed. Request vendor documentation; do not infer electrical compatibility from connectors. Use PIESIA as investigation priority, not approved purchase. No invented price: all candidates price status = quote required.
+No final selection until unit procurement, actual price, mechanical drawing, cooler mounting/height, RAM clearance, CPU/VRM power limits, GPU link and power, panel pinout, Linux, and physical validation are confirmed. Request vendor documentation; do not infer electrical compatibility from connectors. Use PIESIA as investigation priority, not approved purchase. PIESIA public listing: USD 108 for 1–99 units, USD 110 sample; exact revision, freight and binding quote required. [Price evidence](../../docs/data/catalog.json).
