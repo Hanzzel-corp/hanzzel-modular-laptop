@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HMI draft offline module manifest",
+  "type": "object",
+  "required": [
+    "id",
+    "interface_version",
+    "family",
+    "profile",
+    "native_link",
+    "mechanical_key",
+    "max_power_mw",
+    "voltage_mv"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interface_version": {
+      "const": "0.1"
+    },
+    "family": {
+      "enum": [
+        "CORE",
+        "MEM",
+        "GPU",
+        "SSD",
+        "IO",
+        "DISPLAY",
+        "POWER",
+        "CTRL",
+        "THERMAL",
+        "CHASSIS"
+      ]
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_link": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanical_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_power_mw": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "voltage_mv": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "capacity_gb": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "family": {
+            "const": "MEM"
+          }
+        },
+        "required": [
+          "family"
+        ]
+      },
+      "then": {
+        "required": [
+          "capacity_gb"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": true
+}
