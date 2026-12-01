@@ -12,7 +12,11 @@ Public engineering project for a modular Intel laptop. The primary goal is indep
 - [Intel motherboard candidate register](hardware/motherboards/candidates.md)
 - [Checkpoint — implemented, verified, pending](CHECKPOINT.md)
 
+- [Dashboard source](docs/index.html)
+- [Catalog JSON](docs/data/catalog.json)
+- [Price history](docs/data/history/2026-12-01.json)
+
 ## Status / Estado
-Concept and manufacturer specification research. No hardware purchase, final component selection, physical prototype, measured thermal performance or verified prices yet. FreeCAD, price tracker, compatibility engine and GitHub Pages are planned.
+Concept and manufacturer specification research. No hardware purchase, final component selection, physical prototype, measured thermal performance or verified prices yet. FreeCAD, scheduled price collection and Pages activation are pending. V0.2 adds a static bilingual dashboard, sourced catalog, historical price snapshot, preliminary compatibility checks and power calculator.
 
 Hanzzel Corp · Open engineering research.
