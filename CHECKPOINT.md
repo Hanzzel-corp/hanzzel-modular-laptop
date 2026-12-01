@@ -6,8 +6,9 @@
 - PIESIA ITX610B manufacturer lists socket LGA1700, DDR5 SO-DIMM, PCIe x16.
 - ASRock B860TM-ITX manufacturer manual layout shows RAM in a distinct area from CPU; no standard x16 slot listed.
 - Lenovo P1 Gen 7 documents removable LPCAMM2.
+- V0.2: bilingual static dashboard, six candidate records, five price observations, compatibility matrix and hypothetical power calculator; initial dated snapshot.
 ## Pending
-- Supplier single-unit quotations, shipping and import costs; price tracker and public Pages dashboard.
+- Supplier binding quotations, shipping and import costs; scheduled source refresh and Pages activation.
 - Mechanical drawings, compatible CPU/GPU/RAM SKU, power budget and cooling envelopes.
 - FreeCAD model, thermal simulation and matched experimental benchmarks.
 - Bench prototype, battery safety and integration. No component purchased or selected definitively.
