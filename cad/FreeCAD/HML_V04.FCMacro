@@ -1,0 +1,32 @@
+# HML V0.4 — FreeCAD macro: select layout.json, create editable Part::Box objects.
+import json, itertools
+import FreeCAD as App
+import FreeCADGui as Gui
+import Part
+from PySide import QtWidgets
+path, _ = QtWidgets.QFileDialog.getOpenFileName(None, "Select HML layout.json", "", "JSON (*.json)")
+if path:
+    with open(path, encoding="utf-8") as handle:
+        layout = json.load(handle)
+    objects = layout["objects"]
+    bounds = layout["chassis"]
+    for a in objects:
+        if not all(s > 0 and 0 <= x and x+s <= b for x,s,b in zip(a["xyz"],a["size"],bounds)):
+            raise ValueError("Out of bounds: "+a["id"])
+    for a,b in itertools.combinations(objects,2):
+        if all(min(x+s,y+t)-max(x,y)>1e-7 for x,s,y,t in zip(a["xyz"],a["size"],b["xyz"],b["size"])):
+            raise ValueError("Overlap: "+a["id"]+" / "+b["id"])
+    colors = {"structure":(0.54,0.59,0.65),"core":(0.26,0.48,0.38),"cpu":(0.87,0.58,0.30),"ram":(0.35,0.66,0.87),"gpu":(0.64,0.55,0.87),"storage":(0.39,0.62,0.61),"power":(0.46,0.71,0.58),"baffle":(0.89,0.76,0.40),"input":(0.67,0.70,0.74)}
+    doc = App.newDocument("HML_V04_Concept")
+    for a in objects:
+        obj = doc.addObject("Part::Box", a["id"])
+        obj.Label = a["label"]
+        obj.Length, obj.Width, obj.Height = a["size"]
+        obj.Placement.Base = App.Vector(*a["xyz"])
+        obj.ViewObject.ShapeColor = colors[a["kind"]]
+        if a["kind"] == "input":
+            obj.ViewObject.Transparency = 80
+    doc.recompute()
+    Gui.activeDocument().activeView().viewAxonometric()
+    Gui.activeDocument().activeView().fitAll()
+    # Save as FCStd from the FreeCAD UI; optional export via File > Export.
