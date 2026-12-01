@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "version": "0.2.0",
+  "observed": "2026-12-01",
+  "items": [
+    {
+      "id": "piesia-itx610b",
+      "category": "motherboard",
+      "name": "PIESIA ITX610B",
+      "spec": "LGA1700 · 2 DDR5 SO-DIMM / 64 GB · PCIe x16 · DC 12–24 V",
+      "dimensions_mm": [
+        170,
+        170,
+        null
+      ],
+      "watts": null,
+      "source": "https://www.piesia.com/prod_view.aspx?FId=t3%3A406%3A3&Id=899&TypeId=406",
+      "offer": {
+        "amount": 108,
+        "currency": "USD",
+        "type": "listing",
+        "availability": "unconfirmed",
+        "supplier": "PIESIA / Made-in-China",
+        "url": "https://piesia.en.made-in-china.com/product/pZetXghxCjTb/China-Mini-Itx-Motherboard-LGA-1700-H610-Q670-Chipset-Intel-13th-12th-Gen-2-LAN-4-COM-2-DDR5-Lvds-2-HD-2-Dp-X86-Industrial-Motherboard.html",
+        "min_qty": 1,
+        "observed": "2026-12-01"
+      },
+      "es": "Muestra USD 110; envío y revisión exacta pendientes.",
+      "en": "Sample USD 110; shipping and exact revision unconfirmed."
+    },
+    {
+      "id": "asrock-b860tm",
+      "category": "motherboard",
+      "name": "ASRock B860TM-ITX/TPM/TB4/DP",
+      "spec": "LGA1851 · DDR5 SO-DIMM · Thin Mini-ITX · no standard x16 slot",
+      "dimensions_mm": [
+        170,
+        170,
+        null
+      ],
+      "watts": null,
+      "source": "https://www.asrock.com/mb/Intel/B860TM-ITXTPMTB4DP/index.asp",
+      "offer": null,
+      "es": "Alternativa; no compatible con el i5-13500T.",
+      "en": "Alternative; incompatible with i5-13500T."
+    },
+    {
+      "id": "i5-13500t",
+      "category": "cpu",
+      "name": "Intel Core i5-13500T",
+      "spec": "LGA1700 · 14C/20T · DDR5-4800 · 35 W base / 92 W turbo",
+      "dimensions_mm": [
+        45,
+        37.5,
+        null
+      ],
+      "watts": 92,
+      "source": "https://www.intel.com/content/www/us/en/products/sku/230578/intel-core-i513500t-processor-24m-cache-up-to-4-60-ghz/specifications.html",
+      "offer": {
+        "amount": 232,
+        "currency": "USD",
+        "type": "reference",
+        "availability": "unconfirmed",
+        "supplier": "Intel RCP",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/230578/intel-core-i513500t-processor-24m-cache-up-to-4-60-ghz/specifications.html",
+        "min_qty": null,
+        "observed": "2026-12-01"
+      },
+      "es": "BIOS y límite de potencia de placa pendientes.",
+      "en": "Board BIOS and power limit unverified."
+    },
+    {
+      "id": "crucial-64",
+      "category": "ram",
+      "name": "Crucial CT2K32G56C46S5",
+      "spec": "64 GB (2×32) DDR5-5600 SO-DIMM",
+      "dimensions_mm": null,
+      "watts": null,
+      "source": "https://www.bestbuy.com/product/crucial-64gb-kit-2x32gb-ddr5-5600-sodimm/6559255",
+      "offer": {
+        "amount": 629.99,
+        "currency": "USD",
+        "type": "listing",
+        "availability": "out_of_stock",
+        "supplier": "Best Buy US",
+        "url": "https://www.bestbuy.com/product/crucial-64gb-kit-2x32gb-ddr5-5600-sodimm/6559255",
+        "min_qty": 1,
+        "observed": "2026-12-01"
+      },
+      "es": "Kit sin stock; velocidad real y QVL pendientes.",
+      "en": "Out of stock; actual speed and QVL pending."
+    },
+    {
+      "id": "arc-a310",
+      "category": "gpu",
+      "name": "Sparkle Intel Arc A310 ECO SA310C-4G",
+      "spec": "4 GB GDDR6 · 50 W TBP · single-slot / low profile",
+      "dimensions_mm": null,
+      "watts": 50,
+      "source": "https://www.sparkle.com.tw/en/products/view/f22F9bC73c50",
+      "offer": {
+        "amount": 199,
+        "currency": "AUD",
+        "type": "listing",
+        "availability": "out_of_stock",
+        "supplier": "PC Case Gear Australia",
+        "url": "https://www.pccasegear.com/products/67093/sparkle-intel-arc-a310-eco-edition-4gb",
+        "min_qty": 1,
+        "observed": "2026-12-01"
+      },
+      "es": "Validar ReBAR, potencia PCIe, riser, dimensiones y Linux; GPU de banco, no objetivo de IA final.",
+      "en": "Validate ReBAR, PCIe power, riser, dimensions and Linux; bench GPU, not final AI target."
+    },
+    {
+      "id": "samsung-990",
+      "category": "storage",
+      "name": "Samsung 990 EVO Plus 2 TB",
+      "spec": "M.2 2280 · NVMe PCIe 4.0 x4 / 5.0 x2",
+      "dimensions_mm": [
+        80,
+        22,
+        null
+      ],
+      "watts": null,
+      "source": "https://www.samsung.com/us/memory-storage/nvme-ssd/990-evo-plus-gen4-nvme-ssd-2tb-sku-mz-v9s2t0b-am/",
+      "offer": {
+        "amount": 579.99,
+        "currency": "USD",
+        "type": "listing",
+        "availability": "listed",
+        "supplier": "Best Buy US",
+        "url": "https://www.bestbuy.com/product/samsung-990-evo-plus-ssd-2tb-pcie-gen-4x4--5x2-m-2-2280-speeds-up-to-7250-mb-s/6601257",
+        "min_qty": 1,
+        "observed": "2026-12-01"
+      },
+      "es": "Precio observado, no presupuesto objetivo.",
+      "en": "Observed price, not a target budget."
+    }
+  ],
+  "needs": [
+    {
+      "id": "display",
+      "es": "Pantalla y controlador",
+      "en": "Display and controller",
+      "interface": "eDP/DP/HDMI"
+    },
+    {
+      "id": "input",
+      "es": "Teclado y touchpad",
+      "en": "Keyboard and touchpad",
+      "interface": "USB HID"
+    },
+    {
+      "id": "io",
+      "es": "Puertos y audio",
+      "en": "Ports and audio",
+      "interface": "USB / SATA"
+    },
+    {
+      "id": "thermal",
+      "es": "Refrigeración CPU, RAM y GPU",
+      "en": "CPU, RAM and GPU cooling",
+      "interface": "PWM / mechanical"
+    },
+    {
+      "id": "power",
+      "es": "Fuente y batería protegida",
+      "en": "Power supply and protected battery",
+      "interface": "DC / BMS"
+    },
+    {
+      "id": "chassis",
+      "es": "Carcasa y bisagras",
+      "en": "Chassis and hinges",
+      "interface": "FreeCAD"
+    }
+  ],
+  "compatibility": [
+    {
+      "a": "piesia-itx610b",
+      "b": "i5-13500t",
+      "status": "conditional",
+      "es": "Socket coincide; BIOS, VRM y potencia turbo pendientes.",
+      "en": "Socket matches; BIOS, VRM and turbo power pending."
+    },
+    {
+      "a": "asrock-b860tm",
+      "b": "i5-13500t",
+      "status": "incompatible",
+      "es": "LGA1851 frente a LGA1700.",
+      "en": "LGA1851 vs LGA1700."
+    },
+    {
+      "a": "piesia-itx610b",
+      "b": "crucial-64",
+      "status": "conditional",
+      "es": "Formato y capacidad coinciden; QVL y frecuencia pendientes.",
+      "en": "Form factor and capacity match; QVL and speed pending."
+    },
+    {
+      "a": "piesia-itx610b",
+      "b": "arc-a310",
+      "status": "conditional",
+      "es": "PCIe; validar ReBAR, potencia y riser.",
+      "en": "PCIe; verify ReBAR, power and riser."
+    },
+    {
+      "a": "piesia-itx610b",
+      "b": "samsung-990",
+      "status": "conditional",
+      "es": "M.2 2280; verificar enlace y arranque.",
+      "en": "M.2 2280; verify link and boot."
+    }
+  ]
+}
