@@ -1,0 +1,236 @@
+{
+  "version": "0.4.0",
+  "units": "mm",
+  "chassis": [
+    380,
+    285,
+    60
+  ],
+  "objects": [
+    {
+      "id": "Base",
+      "label": "Base plate",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        380,
+        285,
+        2
+      ],
+      "kind": "structure"
+    },
+    {
+      "id": "LeftRail",
+      "label": "Left wall envelope",
+      "xyz": [
+        0,
+        2,
+        2
+      ],
+      "size": [
+        2,
+        281,
+        56
+      ],
+      "kind": "structure"
+    },
+    {
+      "id": "RightRail",
+      "label": "Right wall envelope",
+      "xyz": [
+        378,
+        2,
+        2
+      ],
+      "size": [
+        2,
+        281,
+        56
+      ],
+      "kind": "structure"
+    },
+    {
+      "id": "FrontRail",
+      "label": "Front wall envelope",
+      "xyz": [
+        2,
+        0,
+        2
+      ],
+      "size": [
+        376,
+        2,
+        56
+      ],
+      "kind": "structure"
+    },
+    {
+      "id": "Core",
+      "label": "PIESIA board footprint (height assumed)",
+      "xyz": [
+        12,
+        100,
+        4
+      ],
+      "size": [
+        170,
+        170,
+        2
+      ],
+      "kind": "core"
+    },
+    {
+      "id": "CPU",
+      "label": "Noctua cooler envelope (location assumed)",
+      "xyz": [
+        22,
+        170,
+        12
+      ],
+      "size": [
+        95,
+        95,
+        37
+      ],
+      "kind": "cpu"
+    },
+    {
+      "id": "RAM",
+      "label": "RAM reserved zone (assumed)",
+      "xyz": [
+        130,
+        170,
+        8
+      ],
+      "size": [
+        48,
+        90,
+        12
+      ],
+      "kind": "ram"
+    },
+    {
+      "id": "GPU",
+      "label": "Arc A310 ECO horizontal envelope",
+      "xyz": [
+        208,
+        193,
+        8
+      ],
+      "size": [
+        156,
+        69,
+        15
+      ],
+      "kind": "gpu"
+    },
+    {
+      "id": "SSD",
+      "label": "NVMe envelope (height assumed)",
+      "xyz": [
+        215,
+        145,
+        6
+      ],
+      "size": [
+        80,
+        22,
+        5
+      ],
+      "kind": "storage"
+    },
+    {
+      "id": "BatteryReserve",
+      "label": "Battery reservation only - not installed",
+      "xyz": [
+        15,
+        15,
+        4
+      ],
+      "size": [
+        165,
+        65,
+        15
+      ],
+      "kind": "power"
+    },
+    {
+      "id": "CPURAMBaffle",
+      "label": "CPU/RAM baffle concept",
+      "xyz": [
+        124,
+        165,
+        20
+      ],
+      "size": [
+        2,
+        105,
+        34
+      ],
+      "kind": "baffle"
+    },
+    {
+      "id": "GPUBaffle",
+      "label": "Core/GPU baffle concept",
+      "xyz": [
+        196,
+        180,
+        4
+      ],
+      "size": [
+        2,
+        90,
+        50
+      ],
+      "kind": "baffle"
+    },
+    {
+      "id": "PowerBaffle",
+      "label": "Power thermal barrier concept",
+      "xyz": [
+        12,
+        88,
+        2
+      ],
+      "size": [
+        176,
+        2,
+        52
+      ],
+      "kind": "baffle"
+    },
+    {
+      "id": "KeyboardReserve",
+      "label": "Keyboard reservation (assumed)",
+      "xyz": [
+        20,
+        100,
+        56
+      ],
+      "size": [
+        340,
+        105,
+        3
+      ],
+      "kind": "input"
+    },
+    {
+      "id": "TouchpadReserve",
+      "label": "Touchpad reservation (assumed)",
+      "xyz": [
+        125,
+        8,
+        56
+      ],
+      "size": [
+        130,
+        82,
+        3
+      ],
+      "kind": "input"
+    }
+  ]
+}
