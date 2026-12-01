@@ -1,0 +1,410 @@
+{
+  "warning": "All DEMO values are fictional software test fixtures, not electrical specifications or DDR5 module input supply. No actual host profile has been approved.",
+  "fixtures": [
+    {
+      "name": "64GB candidate",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "candidate_only"
+    },
+    {
+      "name": "128GB candidate",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 128,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "candidate_only"
+    },
+    {
+      "name": "too large",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 192,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "unknown power",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": null,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "excess power",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 11000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "wrong voltage",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1200
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "wrong key",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-B",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "wrong link",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "LPDDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "wrong family",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "GPU",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "unknown profile",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "OTHER",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "version mismatch",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "1.0",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "negative capacity",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": -64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "duplicate profile",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          },
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": {
+        "id": "DEMO-001",
+        "interface_version": "0.1",
+        "family": "MEM",
+        "profile": "DEMO-DDR5-A",
+        "native_link": "DDR5",
+        "mechanical_key": "DEMO-A",
+        "capacity_gb": 64,
+        "max_power_mw": 5000,
+        "voltage_mv": 1100
+      },
+      "expected": "rejected"
+    },
+    {
+      "name": "invalid input",
+      "host": {
+        "interface_version": "0.1",
+        "profiles": [
+          {
+            "id": "DEMO-DDR5-A",
+            "family": "MEM",
+            "native_link": "DDR5",
+            "mechanical_key": "DEMO-A",
+            "max_capacity_gb": 128,
+            "max_power_mw": 10000,
+            "voltage_mv": 1100
+          }
+        ]
+      },
+      "module": null,
+      "expected": "invalid"
+    }
+  ]
+}
