@@ -301,5 +301,6 @@
       "es": "Socket coincide; verificar montaje, potencia sostenida y temperatura.",
       "en": "Socket matches; verify mounting, sustained power and temperature."
     }
-  ]
+  ],
+  "architecture_status": "historical_reference_catalog_not_selected_for_v0.5"
 }
