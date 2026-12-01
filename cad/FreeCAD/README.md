@@ -1,5 +1,5 @@
 # HML mechanical laboratory — V0.4
-2026-12-01. Conceptual envelope study only, not a manufacturing drawing.
+2026-12-01. HISTORICAL / NOT APPROVED: superseded as layout direction by [V0.5](../../docs/architecture/hml-v0.5.md). Conceptual envelope study only, not a manufacturing drawing.
 
 ## Parametric source
 - [layout.json](layout.json): dimensions and positions in mm; origin at front-left bottom; +Y towards rear, +Z upwards.
