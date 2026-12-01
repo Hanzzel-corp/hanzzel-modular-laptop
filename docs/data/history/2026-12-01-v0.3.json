@@ -1,0 +1,83 @@
+{
+  "observed": "2026-12-01",
+  "version": "0.3.0",
+  "offers": [
+    {
+      "id": "piesia-itx610b",
+      "amount": 108,
+      "currency": "USD",
+      "type": "listing",
+      "availability": "unconfirmed",
+      "supplier": "PIESIA / Made-in-China",
+      "url": "https://piesia.en.made-in-china.com/product/pZetXghxCjTb/China-Mini-Itx-Motherboard-LGA-1700-H610-Q670-Chipset-Intel-13th-12th-Gen-2-LAN-4-COM-2-DDR5-Lvds-2-HD-2-Dp-X86-Industrial-Motherboard.html",
+      "min_qty": 1,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "i5-13500t",
+      "amount": 232,
+      "currency": "USD",
+      "type": "reference",
+      "availability": "unconfirmed",
+      "supplier": "Intel RCP",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230578/intel-core-i513500t-processor-24m-cache-up-to-4-60-ghz/specifications.html",
+      "min_qty": null,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "crucial-64",
+      "amount": 629.99,
+      "currency": "USD",
+      "type": "listing",
+      "availability": "out_of_stock",
+      "supplier": "Best Buy US",
+      "url": "https://www.bestbuy.com/product/crucial-64gb-kit-2x32gb-ddr5-5600-sodimm/6559255",
+      "min_qty": 1,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "arc-a310",
+      "amount": 199,
+      "currency": "AUD",
+      "type": "listing",
+      "availability": "out_of_stock",
+      "supplier": "PC Case Gear Australia",
+      "url": "https://www.pccasegear.com/products/67093/sparkle-intel-arc-a310-eco-edition-4gb",
+      "min_qty": 1,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "samsung-990",
+      "amount": 579.99,
+      "currency": "USD",
+      "type": "listing",
+      "availability": "listed",
+      "supplier": "Best Buy US",
+      "url": "https://www.bestbuy.com/product/samsung-990-evo-plus-ssd-2tb-pcie-gen-4x4--5x2-m-2-2280-speeds-up-to-7250-mb-s/6601257",
+      "min_qty": 1,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "framework16-keyboard",
+      "amount": 79,
+      "currency": "USD",
+      "type": "listing",
+      "availability": "unconfirmed",
+      "supplier": "Framework US marketplace",
+      "url": "https://frame.work/marketplace/keyboards/",
+      "min_qty": null,
+      "observed": "2026-12-01"
+    },
+    {
+      "id": "framework16-touchpad",
+      "amount": 49,
+      "currency": "USD",
+      "type": "listing",
+      "availability": "unconfirmed",
+      "supplier": "Framework US marketplace",
+      "url": "https://frame.work/marketplace/parts/",
+      "min_qty": null,
+      "observed": "2026-12-01"
+    }
+  ]
+}
