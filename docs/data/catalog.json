@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "observed": "2026-12-01",
   "items": [
     {
@@ -135,19 +135,89 @@
       },
       "es": "Precio observado, no presupuesto objetivo.",
       "en": "Observed price, not a target budget."
+    },
+    {
+      "id": "boe-nz2",
+      "category": "display",
+      "name": "BOE NE160QDM-NZ2",
+      "spec": "16 in · 2560×1600 · eDP 4 lanes / 40 pin",
+      "dimensions_mm": null,
+      "watts": null,
+      "source": "https://www.enlcd.com/es/products/38934",
+      "offer": null,
+      "es": "Precio de reemplazo desde $68.01 publicado por LaptopScreen; moneda y panel exacto pendientes de confirmación. No conectar sin pinout, voltaje, cable y controlador adecuados.",
+      "en": "LaptopScreen replacement listing starts at $68.01; currency and exact panel unconfirmed. Verify pinout, voltage, cable and controller before connection."
+    },
+    {
+      "id": "framework16-keyboard",
+      "category": "input",
+      "name": "Framework Laptop 16 One Piece Keyboard Module (US English)",
+      "spec": "Modular USB input reference; exact one-piece envelope pending",
+      "dimensions_mm": null,
+      "watts": null,
+      "source": "https://github.com/FrameworkComputer/InputModules",
+      "offer": {
+        "amount": 79,
+        "currency": "USD",
+        "type": "listing",
+        "availability": "unconfirmed",
+        "supplier": "Framework US marketplace",
+        "url": "https://frame.work/marketplace/keyboards/",
+        "min_qty": null,
+        "observed": "2026-12-01"
+      },
+      "es": "Referencia abierta; validar conector y adaptador específicos. Buscar equivalente OEM y distribución ES.",
+      "en": "Open reference; verify specific connector and adapter. Seek OEM alternative and Spanish layout."
+    },
+    {
+      "id": "framework16-touchpad",
+      "category": "input",
+      "name": "Framework Laptop 16 Touchpad Module",
+      "spec": "122.6 × 76.6 mm active touch surface (not module envelope)",
+      "dimensions_mm": null,
+      "watts": null,
+      "source": "https://frame.work/laptop16?tab=specs",
+      "offer": {
+        "amount": 49,
+        "currency": "USD",
+        "type": "listing",
+        "availability": "unconfirmed",
+        "supplier": "Framework US marketplace",
+        "url": "https://frame.work/marketplace/parts/",
+        "min_qty": null,
+        "observed": "2026-12-01"
+      },
+      "es": "Validar controlador, pinout y dimensiones totales. No asumir compatibilidad USB directa.",
+      "en": "Verify controller, pinout and full module dimensions. Do not assume direct USB compatibility."
+    },
+    {
+      "id": "noctua-l9i",
+      "category": "thermal",
+      "name": "Noctua NH-L9i-17xx",
+      "spec": "Intel LGA1700/1851 · 92 mm PWM fan · low profile",
+      "dimensions_mm": [
+        95,
+        95,
+        37
+      ],
+      "watts": null,
+      "source": "https://www.noctua.at/en/products/nh-l9i-17xx/specifications",
+      "offer": null,
+      "es": "Disipador de banco; verificar holgura y capacidad bajo potencia sostenida y turbo. No es diseño final.",
+      "en": "Bench cooler; verify clearances and sustained/turbo thermal capacity. Not final design."
     }
   ],
   "needs": [
     {
       "id": "display",
-      "es": "Pantalla y controlador",
-      "en": "Display and controller",
+      "es": "Controlador, cable eDP y panel exacto",
+      "en": "Controller, eDP cable and exact panel",
       "interface": "eDP/DP/HDMI"
     },
     {
       "id": "input",
-      "es": "Teclado y touchpad",
-      "en": "Keyboard and touchpad",
+      "es": "Adaptadores de entrada y equivalentes OEM chinos",
+      "en": "Input adapters and Chinese OEM alternatives",
       "interface": "USB HID"
     },
     {
@@ -158,8 +228,8 @@
     },
     {
       "id": "thermal",
-      "es": "Refrigeración CPU, RAM y GPU",
-      "en": "CPU, RAM and GPU cooling",
+      "es": "Conductos y refrigeración dedicada RAM/GPU",
+      "en": "Ducts and dedicated RAM/GPU cooling",
       "interface": "PWM / mechanical"
     },
     {
@@ -210,6 +280,20 @@
       "status": "conditional",
       "es": "M.2 2280; verificar enlace y arranque.",
       "en": "M.2 2280; verify link and boot."
+    },
+    {
+      "a": "piesia-itx610b",
+      "b": "boe-nz2",
+      "status": "conditional",
+      "es": "eDP declarado; verificar 4 lanes, resolución, pinout y potencia de backlight.",
+      "en": "eDP listed; verify 4 lanes, resolution, pinout and backlight power."
+    },
+    {
+      "a": "i5-13500t",
+      "b": "noctua-l9i",
+      "status": "conditional",
+      "es": "Socket coincide; verificar montaje, potencia sostenida y temperatura.",
+      "en": "Socket matches; verify mounting, sustained power and temperature."
     }
   ]
 }
