@@ -1,11 +1,21 @@
 # Hanzzel Modular Laptop (HML)
 Open modular Intel laptop engineering project
 
-**Independent thermal zones · Replaceable Intel compute core · Distributed peripheral modules**
+**Owner choice · Minimal Intel compute island · Open module interfaces · Independent thermal zones**
 
 Proyecto público de ingeniería de una computadora portátil Intel. El objetivo principal es la independencia térmica y funcional de CPU, RAM, GPU y otros subsistemas, no solo su reparación. La carcasa se diseña alrededor de la arquitectura.
 
 Public engineering project for a modular Intel laptop. The primary goal is independent thermal management and functional separation of CPU, RAM, GPU and peripheral subsystems, rather than repairability alone.
+
+## Current direction / Dirección actual — V0.5
+El propietario elige los módulos. El proyecto desarrolla un núcleo Intel mínimo, cartuchos extraíbles y una estructura de interconexión, no una notebook convencional adaptada. El diseño V0.4 queda como antecedente no aprobado.
+
+- [V0.5 architecture](docs/architecture/hml-v0.5.md)
+- [HMI interface specification draft](docs/hmi/spec-v0.1.md)
+- [Offline HMI compatibility experiment](hmi/README.md)
+- [Electrical / KiCad phase 0](hardware/electrical/README.md)
+- [ODM RFQ](hardware/odm/RFQ-intel-core-v0.1.md)
+- [Owner economics](docs/architecture/owner-economics.md)
 
 ## Engineering documents / Documentación
 - [Architecture v0.1 — thermal independence](docs/architecture/thermal-independence-v0.1.md)
@@ -21,6 +31,6 @@ Concept and manufacturer specification research. No hardware purchase, final com
 
 V0.3 extends the catalog with display, modular input and independent CPU cooling references. See [peripheral research](hardware/peripherals/candidates.md).
 
-V0.4: [mechanical lab and FreeCAD macro](cad/FreeCAD/README.md), provisional 3D envelopes and independent cooling zones.
+Archived V0.4 (not approved): [mechanical lab and FreeCAD macro](cad/FreeCAD/README.md), provisional 3D envelopes and independent cooling zones.
 
 Hanzzel Corp · Open engineering research.
