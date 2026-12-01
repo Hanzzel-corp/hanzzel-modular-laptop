@@ -17,8 +17,10 @@ Public engineering project for a modular Intel laptop. The primary goal is indep
 - [Price history](docs/data/history/2026-12-01.json)
 
 ## Status / Estado
-Concept and manufacturer specification research. No hardware purchase, final component selection, physical prototype, measured thermal performance yet; published price observations are recorded separately from confirmed purchase quotes. FreeCAD, scheduled price collection and Pages activation are pending. V0.2 adds a static bilingual dashboard, sourced catalog, historical price snapshot, preliminary compatibility checks and power calculator.
+Concept and manufacturer specification research. No hardware purchase, final component selection, physical prototype, measured thermal performance yet; published price observations are recorded separately from confirmed purchase quotes. FreeCAD runtime validation, detailed CAD, scheduled price collection and public Pages reachability are pending. V0.2 adds a static bilingual dashboard, sourced catalog, historical price snapshot, preliminary compatibility checks and power calculator.
 
 V0.3 extends the catalog with display, modular input and independent CPU cooling references. See [peripheral research](hardware/peripherals/candidates.md).
+
+V0.4: [mechanical lab and FreeCAD macro](cad/FreeCAD/README.md), provisional 3D envelopes and independent cooling zones.
 
 Hanzzel Corp · Open engineering research.
