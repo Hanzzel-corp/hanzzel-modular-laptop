@@ -1,0 +1,15 @@
+# HML checkpoint — 2026-12-01
+## Implemented
+- Public Intel modular laptop research project.
+- Draft thermal and functional independence requirements and candidate register.
+## Verified (documentary only)
+- PIESIA ITX610B manufacturer lists socket LGA1700, DDR5 SO-DIMM, PCIe x16.
+- ASRock B860TM-ITX manufacturer manual layout shows RAM in a distinct area from CPU; no standard x16 slot listed.
+- Lenovo P1 Gen 7 documents removable LPCAMM2.
+## Pending
+- Supplier single-unit quotations, shipping and import costs; price tracker and public Pages dashboard.
+- Mechanical drawings, compatible CPU/GPU/RAM SKU, power budget and cooling envelopes.
+- FreeCAD model, thermal simulation and matched experimental benchmarks.
+- Bench prototype, battery safety and integration. No component purchased or selected definitively.
+## Next
+Obtain PIESIA board revision and drawings, compare at least two core layouts and validate GPU supply/interface before purchasing. Do not redo documented research unless specifications change.
