@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "observed": "2026-12-01",
   "items": [
     {
@@ -94,8 +94,12 @@
       "id": "arc-a310",
       "category": "gpu",
       "name": "Sparkle Intel Arc A310 ECO SA310C-4G",
-      "spec": "4 GB GDDR6 · 50 W TBP · single-slot / low profile",
-      "dimensions_mm": null,
+      "spec": "4 GB GDDR6 · 50 W TBP · PCIe 4.0 x8 · 156 × 69 × 15 mm",
+      "dimensions_mm": [
+        156,
+        69,
+        15
+      ],
       "watts": 50,
       "source": "https://www.sparkle.com.tw/en/products/view/f22F9bC73c50",
       "offer": {
@@ -109,7 +113,9 @@
         "observed": "2026-12-01"
       },
       "es": "Validar ReBAR, potencia PCIe, riser, dimensiones y Linux; GPU de banco, no objetivo de IA final.",
-      "en": "Validate ReBAR, PCIe power, riser, dimensions and Linux; bench GPU, not final AI target."
+      "en": "Validate ReBAR, PCIe power, riser, dimensions and Linux; bench GPU, not final AI target.",
+      "mass_g": 202,
+      "dimension_source": "https://www.sparkle.com.tw/files/20240729114820639.pdf"
     },
     {
       "id": "samsung-990",
