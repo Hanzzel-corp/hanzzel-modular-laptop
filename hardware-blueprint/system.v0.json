@@ -1,0 +1,306 @@
+{
+  "version": "0.1",
+  "mode": "simulation",
+  "modules": [
+    {
+      "id": "core",
+      "family": "CORE",
+      "critical": true,
+      "ports": {
+        "mem": {
+          "type": "data",
+          "protocol": "DDR5",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "gpu": {
+          "type": "data",
+          "protocol": "PCIe",
+          "dir": "bidirectional",
+          "required": false
+        },
+        "ssd": {
+          "type": "data",
+          "protocol": "NVMe",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "io": {
+          "type": "data",
+          "protocol": "USB",
+          "dir": "bidirectional",
+          "required": false
+        },
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        },
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "out",
+          "required": true
+        }
+      },
+      "maxMemoryGB": 128,
+      "maxPowerW": 92
+    },
+    {
+      "id": "memory",
+      "family": "MEM",
+      "critical": true,
+      "ports": {
+        "data": {
+          "type": "data",
+          "protocol": "DDR5",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        },
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "out",
+          "required": true
+        }
+      },
+      "capacityGB": 64,
+      "maxPowerW": 10
+    },
+    {
+      "id": "graphics",
+      "family": "GPU",
+      "critical": false,
+      "ports": {
+        "data": {
+          "type": "data",
+          "protocol": "PCIe",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        },
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "out",
+          "required": true
+        }
+      },
+      "maxPowerW": 50
+    },
+    {
+      "id": "storage",
+      "family": "SSD",
+      "critical": true,
+      "ports": {
+        "data": {
+          "type": "data",
+          "protocol": "NVMe",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        }
+      },
+      "maxPowerW": 8
+    },
+    {
+      "id": "io",
+      "family": "IO",
+      "critical": false,
+      "ports": {
+        "data": {
+          "type": "data",
+          "protocol": "USB",
+          "dir": "bidirectional",
+          "required": true
+        },
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        }
+      },
+      "maxPowerW": 10
+    },
+    {
+      "id": "thermal",
+      "family": "THERMAL",
+      "critical": true,
+      "ports": {
+        "power": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "in",
+          "required": true
+        },
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "out",
+          "required": true
+        },
+        "control": {
+          "type": "control",
+          "protocol": "HMI-CTRL",
+          "dir": "in",
+          "required": true
+        }
+      },
+      "maxPowerW": 12
+    },
+    {
+      "id": "power",
+      "family": "POWER",
+      "critical": true,
+      "ports": {
+        "core": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": true
+        },
+        "memory": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": true
+        },
+        "graphics": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": false
+        },
+        "storage": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": true
+        },
+        "io": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": false
+        },
+        "thermal": {
+          "type": "power",
+          "protocol": "DEMO-DC",
+          "dir": "out",
+          "required": true
+        },
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "out",
+          "required": true
+        }
+      },
+      "budgetW": 250
+    },
+    {
+      "id": "supervisor",
+      "family": "CTRL",
+      "critical": false,
+      "ports": {
+        "telemetry": {
+          "type": "observation",
+          "protocol": "HMI-OBS",
+          "dir": "in",
+          "required": true
+        },
+        "control": {
+          "type": "control",
+          "protocol": "HMI-CTRL",
+          "dir": "out",
+          "required": true
+        }
+      },
+      "virtual": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "core:mem",
+      "to": "memory:data"
+    },
+    {
+      "from": "core:gpu",
+      "to": "graphics:data"
+    },
+    {
+      "from": "core:ssd",
+      "to": "storage:data"
+    },
+    {
+      "from": "core:io",
+      "to": "io:data"
+    },
+    {
+      "from": "power:core",
+      "to": "core:power"
+    },
+    {
+      "from": "power:memory",
+      "to": "memory:power"
+    },
+    {
+      "from": "power:graphics",
+      "to": "graphics:power"
+    },
+    {
+      "from": "power:storage",
+      "to": "storage:power"
+    },
+    {
+      "from": "power:io",
+      "to": "io:power"
+    },
+    {
+      "from": "power:thermal",
+      "to": "thermal:power"
+    },
+    {
+      "from": "core:telemetry",
+      "to": "supervisor:telemetry"
+    },
+    {
+      "from": "memory:telemetry",
+      "to": "supervisor:telemetry"
+    },
+    {
+      "from": "graphics:telemetry",
+      "to": "supervisor:telemetry"
+    },
+    {
+      "from": "thermal:telemetry",
+      "to": "supervisor:telemetry"
+    },
+    {
+      "from": "power:telemetry",
+      "to": "supervisor:telemetry"
+    },
+    {
+      "from": "supervisor:control",
+      "to": "thermal:control"
+    }
+  ]
+}
