@@ -38,3 +38,8 @@ Archived V0.4 (not approved): [mechanical lab and FreeCAD macro](cad/FreeCAD/REA
 V0.6 introduces a simulation-only Hardware Blueprint inspired by Blue Arrow: typed ports, graph validation, stable-slot replacement and observation. Eight illustrative modules, sixteen connections and seventeen synthetic checks passed in the JS execution environment. No electrical authorization or hardware runtime.
 
 Hanzzel Corp · Open engineering research.
+
+## V0.6 dashboard extension — 2026-12-15
+- [Configurator source](docs/configurator.mjs): owner-selected hypothetical RAM, optional GPU, aggregate budget and energy; existing Blueprint validator mirrored byte-for-byte for Pages.
+- Bench catalog screening reports conditional, incompatible and unknown pairs separately, with individual dated prices. No purchasing or electrical authorization.
+- [Regression checks](docs/configurator.test.mjs): run `node docs/configurator.test.mjs` locally. The implementation was checked in a JS execution environment, not a browser or physical prototype.
